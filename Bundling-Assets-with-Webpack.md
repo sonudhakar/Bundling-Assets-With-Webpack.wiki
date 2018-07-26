@@ -17,4 +17,10 @@ It includes :
 * Transpilers
 * Libraries and plugins
 
+## Module Formats
+1. CommonJs
+1. AMD
+1. UMD
+1. ES6 Modules
+
 
