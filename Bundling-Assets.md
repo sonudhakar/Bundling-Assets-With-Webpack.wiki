@@ -19,7 +19,7 @@ It includes :
 
 ## Module Formats
 
-### 1. Commonjs
+###### 1. Commonjs
 
 ```javascript
 //    filename: foo.js
@@ -36,7 +36,7 @@ module.exports = {
 };
 ```
 
-### 2. AMD
+###### 2. AMD
 
 ```javascript
 //    filename: foo.js
@@ -54,7 +54,7 @@ define(['jquery', 'underscore'], function ($, _) {
 });
 ```
 
-### 3. UMD
+###### 3. UMD
 
 ```javascript
 (function (root, factory) {
@@ -83,7 +83,7 @@ define(['jquery', 'underscore'], function ($, _) {
 
 ```
 
-### 4. ES6
+###### 4. ES6
 
 ```javascript
 //    filename: foo.js
@@ -97,10 +97,10 @@ export function c(){};    //    public because it's defined in module.exports
 
 ## Tools to bundle
 
-1. ### Browserify
-1. ### JSPM
-1. ### Webpack
-1. ### RollUp
-1. ### Brunch/Broccoli
-1. ### Sprockets
-1. ### Build your own with gulp and grunt
+1. ###### Browserify
+1. ###### JSPM
+1. ###### Webpack
+1. ###### RollUp
+1. ###### Brunch/Broccoli
+1. ###### Sprockets
+1. ###### Build your own with gulp and grunt
