@@ -67,7 +67,7 @@ define(['jquery', 'underscore'], function ($, _) {
     } else {
         // Browser globals (root is window)
         root.returnExports = factory(root.jQuery, root._);
- }
+    }
 }(this, function ($, _) {         
   //    methods
     function a(){};    //    private because it's not returned (see below)
