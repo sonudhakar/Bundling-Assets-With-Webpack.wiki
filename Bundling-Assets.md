@@ -104,3 +104,9 @@ export function c(){};    //    public because it's defined in module.exports
 1. ###### Brunch/Broccoli
 1. ###### Sprockets
 1. ###### Build your own with gulp and grunt
+
+## Transpilers
+
+1. ###### Babel for es6
+1. ###### CoffeeScript
+1. ###### Typescript
