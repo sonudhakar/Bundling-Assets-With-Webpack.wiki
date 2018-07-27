@@ -19,7 +19,7 @@ It includes :
 
 ## Module Formats
 
-## 1. Commonjs
+### 1. Commonjs
 
 ```javascript
 //    filename: foo.js
@@ -36,7 +36,7 @@ module.exports = {
 };
 ```
 
-## 2. AMD
+### 2. AMD
 
 ```javascript
 //    filename: foo.js
@@ -54,7 +54,7 @@ define(['jquery', 'underscore'], function ($, _) {
 });
 ```
 
-## 3. UMD
+### 3. UMD
 
 ```javascript
 (function (root, factory) {
@@ -69,7 +69,7 @@ define(['jquery', 'underscore'], function ($, _) {
         root.returnExports = factory(root.jQuery, root._);
 ```
 
-## 4. ES6
+### 4. ES6
 
 ```javascript
 //    filename: foo.js
