@@ -94,3 +94,13 @@ export function a(){};    //    private because it's omitted from module.exports
 export function b(){};    //    public because it's defined in module.exports
 export function c(){};    //    public because it's defined in module.exports
 ```
+
+## Tools to bundle
+
+1. ### Browserify
+1. ### JSPM
+1. ### Webpack
+1. ### RollUp
+1. ### Brunch/Broccoli
+1. ### Sprockets
+1. ### Build your own with gulp and grunt
