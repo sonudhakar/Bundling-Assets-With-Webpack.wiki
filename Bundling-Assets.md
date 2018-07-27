@@ -18,12 +18,8 @@ It includes :
 * Libraries and plugins
 
 ## Module Formats
-1. CommonJs
-1. AMD
-1. UMD
-1. ES6 Modules
 
-## Commonjs
+## 1. Commonjs
 
 ```javascript
 //    filename: foo.js
@@ -40,7 +36,7 @@ module.exports = {
 };
 ```
 
-## AMD
+## 2. AMD
 
 ```javascript
 //    filename: foo.js
@@ -58,7 +54,7 @@ define(['jquery', 'underscore'], function ($, _) {
 });
 ```
 
-## UMD
+## 3. UMD
 
 ```javascript
 (function (root, factory) {
@@ -73,7 +69,7 @@ define(['jquery', 'underscore'], function ($, _) {
         root.returnExports = factory(root.jQuery, root._);
 ```
 
-## ES6
+## 4. ES6
 
 ```javascript
 //    filename: foo.js
