@@ -99,7 +99,7 @@ export function c(){};    //    public because it's defined in module.exports
 ## Tools to bundle
 
 1. ###### Browserify
-Browserify allows us to use node.js style modules in the browser. We define dependencies and then Browserify bundles it all up into a single neat and tidy JavaScript file.
+> Browserify allows us to use node.js style modules in the browser. We define dependencies and then Browserify bundles it all up into a single neat and tidy JavaScript file.
 1. ###### JSPM
 1. ###### Webpack
 1. ###### RollUp
